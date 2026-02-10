@@ -1,0 +1,8 @@
+<library path="nav2_free_goal_planner_plugin">
+  <class type="nav2_free_goal_planner::FindNearbyFreeGoal"
+         base_class_type="nav2_core::Behavior">
+    <description>
+      Locates a nearby free cell if the goal is blocked.
+    </description>
+  </class>
+</library>
